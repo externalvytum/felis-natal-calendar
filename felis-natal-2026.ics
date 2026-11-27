@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:caldas-rainha-do-natal-full-programme@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270110
@@ -46,7 +46,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:28a-mostra-internacional-de-doces-licores-conventuais@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261123
@@ -63,7 +63,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:leiria-natal-2026@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270104
@@ -80,7 +80,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:leiria-natal-rides-comboio-roda-carrossel@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270104
@@ -97,7 +97,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:natal-luz-mosteiro-batalha@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270107
@@ -115,7 +115,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:obidos-vila-natal-2026@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270104
@@ -132,7 +132,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:leiria-natal-lights-switch-on@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261127T210000
 SUMMARY:Leiria Natal: lights switch-on
@@ -148,7 +148,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:castelo-magico-montemor-o-velho@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261224
@@ -162,7 +162,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:presepio-tradicional-de-filipe-ferreira@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270107
@@ -179,7 +179,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:mercadinho-batalha-1128@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261128T140000
 DTEND;TZID=Europe/Lisbon:20261128T200000
@@ -194,7 +194,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:marinha-grande-iluminacao@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261128T180000
 SUMMARY:Inauguração da Iluminação de Natal (Marinha Grande)
@@ -208,7 +208,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:mercadinho-batalha-1129@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261129T140000
 DTEND;TZID=Europe/Lisbon:20261129T200000
@@ -223,7 +223,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:concerto-natal-aldeia-natal-leiria-1129@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261129T150000
 DTEND;TZID=Europe/Lisbon:20261129T163000
@@ -239,7 +239,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:cortejo-de-luzes-batalha@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261129T163000
 SUMMARY:Cortejo de Luzes (Batalha)
@@ -255,8 +255,23 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:mira-market-christmas-edition@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261201T100000
+DTEND;TZID=Europe/Lisbon:20261201T190000
+SUMMARY:Mira Market: Christmas Edition
+LOCATION:Casa da Cultura\, Mira de Aire
+DESCRIPTION:Free (public holiday). A Christmas edition of the local market\
+ , an easy holiday-morning outing close to home.\n\nhttps://www.municipio-p
+ ortodemos.pt/pages/1290?event_id=4598
+URL:https://www.municipio-portodemos.pt/pages/1290?event_id=4598
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:caldas-pai-natal-chega@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261201T103000
 SUMMARY:Caldas: Pai Natal arrives
@@ -271,7 +286,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:mercadinho-batalha-1201@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261201T140000
 DTEND;TZID=Europe/Lisbon:20261201T200000
@@ -286,7 +301,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:o-pai-natal-e-a-rainha-da-neve@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261201T160000
 DTEND;TZID=Europe/Lisbon:20261201T180000
@@ -303,7 +318,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:contos-que-relembram-o-natal@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261205
@@ -319,7 +334,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:natal-em-ourem-fatima-lights-mercado-de-natal@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270107
@@ -337,7 +352,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:auto-natal-batalha-1205@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
@@ -351,8 +366,26 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:bosque-encantado-pombal@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Bosque Encantado e Casa do Pai Natal
+LOCATION:Jardim das Tílias (Largo do Cardal)\, Pombal
+DESCRIPTION:Free. Kids follow a lit-up enchanted forest all the way to Pai 
+ Natal's house. Casa do Pai Natal daily 2:30–8pm (24 & 31 Dec 10am–4pm\
+ , closed 25 Dec & 1 Jan). A free Comboio de Natal also leaves from Jardim 
+ do Cardal.\n\nhttps://pombal-acontece.cm-pombal.pt/eventos/bosque-encantad
+ o-e-casa-do-pai-natal-42Mg
+URL:https://pombal-acontece.cm-pombal.pt/eventos/bosque-encantado-e-casa-do
+ -pai-natal-42Mg
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:natal-encantado-10th-edition-porto-de-mos@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270107
@@ -367,8 +400,23 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:pista-de-gelo-pombal@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Pista de Gelo & Natal Divertido (Pombal)
+LOCATION:Largo da Biblioteca\, Pombal
+DESCRIPTION:Listed as free entry\, age 6+. Mon–Thu 2–8pm\, Fri 2–10pm
+ \, Sat–Sun 10am–10pm. An ice rink with a Christmas funfair around it.\
+ n\nhttps://pombal-acontece.cm-pombal.pt/eventos/pista-de-gelo-Cdme
+URL:https://pombal-acontece.cm-pombal.pt/eventos/pista-de-gelo-Cdme
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:e-natal-em-alcobaca@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270107
@@ -384,7 +432,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:caldas-casa-pai-natal-1205@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261205T100000
 DTEND;TZID=Europe/Lisbon:20261205T123000
@@ -400,7 +448,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:mercadinho-batalha-1205@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261205T140000
 DTEND;TZID=Europe/Lisbon:20261205T200000
@@ -415,7 +463,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:o-natal-congelado@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261205T160000
 DTEND;TZID=Europe/Lisbon:20261205T180000
@@ -429,8 +477,24 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:chegada-pai-natal-pombal@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261205T173000
+DTEND;TZID=Europe/Lisbon:20261205T200000
+SUMMARY:Chegada do Pai Natal | Parada de Natal (Pombal)
+LOCATION:Jardim do Cardal\, Pombal
+DESCRIPTION:Free. Pai Natal officially arrives in town with a parade of mus
+ ic and themed characters.\n\nhttps://pombal-acontece.cm-pombal.pt/eventos/
+ chegada-do-pai-natal-a-cidade-de-pombal-parada-de-natal-nieQ
+URL:https://pombal-acontece.cm-pombal.pt/eventos/chegada-do-pai-natal-a-cid
+ ade-de-pombal-parada-de-natal-nieQ
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:mercadinho-de-natal-guia-pombal@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261221
@@ -445,7 +509,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:caldas-casa-pai-natal-1206@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261206T100000
 DTEND;TZID=Europe/Lisbon:20261206T123000
@@ -460,8 +524,38 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:um-bebe-com-alma-e-luz-doce@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261206T100000
+SUMMARY:Um Bebé com alma e luz doce
+LOCATION:Teatro Miguel Franco\, Leiria
+DESCRIPTION:Ticketed. A Christmas cello concert for babies aged 0–36 mont
+ hs\, with families sitting on stage. No entry once it starts.\n\nhttps://l
+ eiriagenda.cm-leiria.pt/pt/agenda/um-bebe-com-alma-e-luz-doce
+URL:https://leiriagenda.cm-leiria.pt/pt/agenda/um-bebe-com-alma-e-luz-doce
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:cinema-batalha-1206@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261206T110000
+SUMMARY:Kids' cinema (Batalha)
+LOCATION:Auditório Municipal\, Batalha
+DESCRIPTION:Free family cinema as part of Natal à Luz do Mosteiro\, alongs
+ ide the Auto de Natal weekends.\n\nhttps://www.cm-batalha.pt/municipe/comu
+ nicacao/noticias/noticia/natal-a-luz-do-mosteiro-da-mote-ao-programa-natal
+ icio-do-municipio-da-batalha
+URL:https://www.cm-batalha.pt/municipe/comunicacao/noticias/noticia/natal-a
+ -luz-do-mosteiro-da-mote-ao-programa-natalicio-do-municipio-da-batalha
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:mercadinho-batalha-1206@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261206T140000
 DTEND;TZID=Europe/Lisbon:20261206T200000
@@ -476,7 +570,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:parada-de-natal-leiria@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261206T150000
 SUMMARY:Parada de Natal (Leiria)
@@ -492,7 +586,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:ninfas-do-lis-orquestra-ars-lusitanae@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261207T213000
 SUMMARY:Ninfas do Lis & Orquestra Ars Lusitanae
@@ -505,8 +599,24 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:tenda-pista-marinha-grande@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270104
+SUMMARY:Tenda de Animação de Natal & Pista de Gelo (Marinha Grande)
+LOCATION:Parque da Cerca\, Marinha Grande
+DESCRIPTION:Opens 8 Dec (activities to 24 Dec\, ice rink to 3 Jan). Mon–T
+ hu 2–8pm\, Fri 2–10pm\, Sat 11am–10pm\, Sun/holidays 11am–8pm. A t
+ reetop course\, Casa do Pai Natal\, giant games\, ateliers and an ice slid
+ e.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:mercadinho-batalha-1208@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261208T140000
 DTEND;TZID=Europe/Lisbon:20261208T200000
@@ -520,8 +630,21 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:gato-tagarela-1208@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261208T153000
+SUMMARY:O Gato Tagarela
+LOCATION:Parque da Cerca\, Marinha Grande
+DESCRIPTION:Opening-day show at the Tenda de Animação de Natal.\n\nhttps:
+ //www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:o-grande-concerto-das-estrelas@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261208T160000
 DTEND;TZID=Europe/Lisbon:20261208T180000
@@ -537,8 +660,21 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:herois-do-presepio-1208@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261208T170000
+SUMMARY:Heróis do Presépio
+LOCATION:Parque da Cerca\, Marinha Grande
+DESCRIPTION:Opening-day show at the Tenda de Animação de Natal.\n\nhttps:
+ //www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:caldas-free-christmas-train@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261225
@@ -554,7 +690,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:auto-natal-batalha-1212@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
@@ -568,8 +704,23 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:mercadinho-vieira-leiria-1212@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercadinho de Natal + Visita do Pai Natal (Vieira de Leiria)
+LOCATION:Largo da República\, Vieira de Leiria
+DESCRIPTION:A seaside village market with visits from Pai Natal. Magic show
+  at 3pm on 13 & 19 Dec.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-m
+ arinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:caldas-casa-pai-natal-1212@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261212T100000
 DTEND;TZID=Europe/Lisbon:20261212T123000
@@ -585,7 +736,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:mercadinho-batalha-1212@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261212T140000
 DTEND;TZID=Europe/Lisbon:20261212T200000
@@ -599,8 +750,64 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:parada-natal-marinha-grande-1212@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261212T153000
+SUMMARY:Parada de Natal (Marinha Grande)
+LOCATION:Parque da Cerca\, Marinha Grande
+DESCRIPTION:The parade brings Pai Natal to town\, ahead of the Tic Tac Nata
+ l show.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:zebra-do-pai-natal-1212@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261212T160000
+SUMMARY:Teatro de Natal «A Zebra do Pai Natal»
+LOCATION:Biblioteca Municipal Afonso Lopes Vieira\, Leiria
+DESCRIPTION:Free\, no booking. A family play based on a book by a local aut
+ hor.\n\nhttps://leiriagenda.cm-leiria.pt/pt/agenda/teatro-de-natal-a-zebra
+ -do-pai-natal
+URL:https://leiriagenda.cm-leiria.pt/pt/agenda/teatro-de-natal-a-zebra-do-p
+ ai-natal
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:tic-tac-natal-1212@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261212T173000
+SUMMARY:Tic Tac Natal
+LOCATION:Parque da Cerca (Tenda de Espetáculos)\, Marinha Grande
+DESCRIPTION:A boy finds a music box with the Spirit of Christmas trapped in
+ side.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:mercadinho-vieira-leiria-1213@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mercadinho de Natal + Visita do Pai Natal (Vieira de Leiria)
+LOCATION:Largo da República\, Vieira de Leiria
+DESCRIPTION:A seaside village market with visits from Pai Natal. Magic show
+  at 3pm on 13 & 19 Dec.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-m
+ arinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:caldas-casa-pai-natal-1213@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261213T100000
 DTEND;TZID=Europe/Lisbon:20261213T123000
@@ -615,8 +822,24 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:cinema-batalha-1213@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261213T110000
+SUMMARY:Kids' cinema (Batalha)
+LOCATION:Auditório Municipal\, Batalha
+DESCRIPTION:Free family cinema as part of Natal à Luz do Mosteiro\, alongs
+ ide the Auto de Natal weekends.\n\nhttps://www.cm-batalha.pt/municipe/comu
+ nicacao/noticias/noticia/natal-a-luz-do-mosteiro-da-mote-ao-programa-natal
+ icio-do-municipio-da-batalha
+URL:https://www.cm-batalha.pt/municipe/comunicacao/noticias/noticia/natal-a
+ -luz-do-mosteiro-da-mote-ao-programa-natalicio-do-municipio-da-batalha
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:mercadinho-batalha-1213@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261213T140000
 DTEND;TZID=Europe/Lisbon:20261213T200000
@@ -631,7 +854,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:bola-de-natal-1213@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261213T150000
 DTEND;TZID=Europe/Lisbon:20261213T170000
@@ -646,8 +869,51 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:guardioes-do-natal-marinha-1213@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261213T153000
+SUMMARY:Os Guardiões do Natal
+LOCATION:Parque da Cerca (Tenda de Espetáculos)\, Marinha Grande
+DESCRIPTION:A family Christmas show\, followed later by a film-soundtracks 
+ concert.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:monstros-das-emocoes-1213@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261213T160000
+DTEND;TZID=Europe/Lisbon:20261213T180000
+SUMMARY:A Festa de Natal dos Monstros das Emoções
+LOCATION:Palco Leiria Natal (Mercado Sant'Ana)\, Leiria
+DESCRIPTION:Free. The emotion monsters build a Christmas Tree of Emotions\,
+  with songs\, slapstick and a secret-santa swap.\n\nhttps://leiriagenda.cm
+ -leiria.pt/pt/agenda/a-festa-de-natal-dos-monstros-das-emocoes
+URL:https://leiriagenda.cm-leiria.pt/pt/agenda/a-festa-de-natal-dos-monstro
+ s-das-emocoes
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:film-soundtracks-marinha-1213@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261213T170000
+SUMMARY:Film Soundtracks Concert (Marinha Grande)
+LOCATION:Parque da Cerca (Tenda de Espetáculos)\, Marinha Grande
+DESCRIPTION:A concert of film music that opens with a children's choir\, af
+ ter Os Guardiões do Natal.\n\nhttps://www.cm-mgrande.pt/viver/cultura/nat
+ al-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:auto-natal-batalha-1219@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
@@ -661,8 +927,23 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:mercadinho-vieira-leiria-1219@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mercadinho de Natal + Visita do Pai Natal (Vieira de Leiria)
+LOCATION:Largo da República\, Vieira de Leiria
+DESCRIPTION:A seaside village market with visits from Pai Natal. Magic show
+  at 3pm on 13 & 19 Dec.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-m
+ arinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:caldas-casa-pai-natal-1219@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261219T100000
 DTEND;TZID=Europe/Lisbon:20261219T123000
@@ -678,7 +959,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:mercadinho-batalha-1219@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261219T140000
 DTEND;TZID=Europe/Lisbon:20261219T200000
@@ -692,8 +973,54 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:bola-de-natal-1219@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261219T150000
+DTEND;TZID=Europe/Lisbon:20261219T170000
+SUMMARY:Sopra a tua Bola de Natal (blow your own bauble)
+LOCATION:PoeirasGlass studio (by the Museu do Vidro)\, Marinha Grande
+DESCRIPTION:Free\, age 10+ with an adult\, max 5 people per hour. Kids blow
+  their own glass Christmas bauble with a master glassblower and collect it
+  the next day. Book by 6 Dec at museu.vidro@cm-mgrande.pt.\n\nhttps://www.
+ cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:zebra-do-pai-natal-1219@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261219T160000
+SUMMARY:Teatro de Natal «A Zebra do Pai Natal»
+LOCATION:Biblioteca Municipal Afonso Lopes Vieira\, Leiria
+DESCRIPTION:Free\, no booking. A family play based on a book by a local aut
+ hor.\n\nhttps://leiriagenda.cm-leiria.pt/pt/agenda/teatro-de-natal-a-zebra
+ -do-pai-natal
+URL:https://leiriagenda.cm-leiria.pt/pt/agenda/teatro-de-natal-a-zebra-do-p
+ ai-natal
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
+UID:mercadinho-vieira-leiria-1220@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mercadinho de Natal + Visita do Pai Natal (Vieira de Leiria)
+LOCATION:Largo da República\, Vieira de Leiria
+DESCRIPTION:A seaside village market with visits from Pai Natal. Magic show
+  at 3pm on 13 & 19 Dec.\n\nhttps://www.cm-mgrande.pt/viver/cultura/natal-m
+ arinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:caldas-casa-pai-natal-1220@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261220T100000
 DTEND;TZID=Europe/Lisbon:20261220T123000
@@ -708,8 +1035,24 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:cinema-batalha-1220@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261220T110000
+SUMMARY:Kids' cinema (Batalha)
+LOCATION:Auditório Municipal\, Batalha
+DESCRIPTION:Free family cinema as part of Natal à Luz do Mosteiro\, alongs
+ ide the Auto de Natal weekends.\n\nhttps://www.cm-batalha.pt/municipe/comu
+ nicacao/noticias/noticia/natal-a-luz-do-mosteiro-da-mote-ao-programa-natal
+ icio-do-municipio-da-batalha
+URL:https://www.cm-batalha.pt/municipe/comunicacao/noticias/noticia/natal-a
+ -luz-do-mosteiro-da-mote-ao-programa-natalicio-do-municipio-da-batalha
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:mercadinho-batalha-1220@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261220T140000
 DTEND;TZID=Europe/Lisbon:20261220T200000
@@ -723,8 +1066,24 @@ TRANSP:TRANSPARENT
 CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
+UID:bola-de-natal-1220@felis-natal
+DTSTAMP:20261127T095834Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Lisbon:20261220T150000
+DTEND;TZID=Europe/Lisbon:20261220T170000
+SUMMARY:Sopra a tua Bola de Natal (blow your own bauble)
+LOCATION:PoeirasGlass studio (by the Museu do Vidro)\, Marinha Grande
+DESCRIPTION:Free\, age 10+ with an adult\, max 5 people per hour. Kids blow
+  their own glass Christmas bauble with a master glassblower and collect it
+  the next day. Book by 6 Dec at museu.vidro@cm-mgrande.pt.\n\nhttps://www.
+ cm-mgrande.pt/viver/cultura/natal-marinha-grande
+URL:https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande
+TRANSP:TRANSPARENT
+CATEGORIES:Christmas,Family
+END:VEVENT
+BEGIN:VEVENT
 UID:caldas-street-theatre-for-kids@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261224
@@ -740,7 +1099,7 @@ CATEGORIES:Christmas,Family
 END:VEVENT
 BEGIN:VEVENT
 UID:bola-de-natal-1222@felis-natal
-DTSTAMP:20261120T122858Z
+DTSTAMP:20261127T095834Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Lisbon:20261222T150000
 DTEND;TZID=Europe/Lisbon:20261222T170000
