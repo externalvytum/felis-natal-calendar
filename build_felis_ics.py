@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds felis-natal-2026.ics from events transcribed from the FeLIS Natal archive doc."""
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 import re, sys, unicodedata
 
 def slug(s):
@@ -9,9 +9,9 @@ def slug(s):
 
 D = lambda m,d,y=2026: date(y,m,d)
 EV = []
-def ev(title, loc, blurb, url, start, end=None, t0=None, t1=None, key=None):
+def ev(title, loc, blurb, url, start, end=None, t0=None, t1=None, key=None, seq=0):
     """All-day: start,end are inclusive dates (t0 None). Timed: start date + t0 (+t1 optional)."""
-    EV.append(dict(title=title, loc=loc, blurb=blurb, url=url, start=start, end=end, t0=t0, t1=t1, key=key))
+    EV.append(dict(title=title, loc=loc, blurb=blurb, url=url, start=start, end=end, t0=t0, t1=t1, key=key, seq=seq))
 
 T=lambda h,m=0:(h,m)
 # ---- Digest 1 ----
@@ -37,7 +37,7 @@ ev("Caldas: free Christmas train","Caldas da Rainha (lit-up streets)","Free trai
 ev("Caldas: street theatre for kids","Caldas da Rainha","Free. Duendes Perdidos, Jornalistas de Natal and Carteiros do Pai Natal.",CAL,D(12,21),D(12,23))
 # ---- Digest 3 ----
 MG="https://www.cm-mgrande.pt/viver/cultura/natal-marinha-grande"
-ev("Inauguração da Iluminação de Natal (Marinha Grande)","Parque da Cerca (by the giant tree), Marinha Grande","Kids can watch the lights come on with a brass band and a dance crew performing.",MG,D(11,28),t0=T(18),key="marinha-grande-iluminacao")
+ev("Inauguração da Iluminação de Natal (Marinha Grande)","Parque da Cerca (by the giant tree), Marinha Grande","The Câmara moved this from 28 Nov. It is now on the same evening as the Tenda opening. Kids can watch the lights come on with a brass band and a dance crew performing.",MG,D(12,8),t0=T(18),key="marinha-grande-iluminacao",seq=1)
 ev("Presépio Tradicional de Filipe Ferreira","Edifício da Resinagem (Museu do Vidro), Marinha Grande","Free. Wed–Fri 10am–1pm & 2–6pm, weekends/holidays 10am–1pm & 2–8pm, closed Mon–Tue. A traditional Portuguese presépio built as a miniature village with over 1,500 pieces. Kids love spotting the tiny details.",MG,D(11,28),date(2027,1,6))
 ev("Cortejo de Luzes (Batalha)","Batalha town streets","Free. A lantern procession that local children take part in, as part of Natal à Luz do Mosteiro. The Christmas village is open weekends & holidays 2–8pm.","https://centralpress.pt/page/156609/redacao/2026/11/19/natal-a-luz-do-mosteiro-da-mote-ao-programa-natalicio-do-municipio-da-batalha",D(11,29),t0=T(16,30))
 ev("O Pai Natal e a Rainha da Neve","Palco Leiria Natal (Mercado Sant'Ana), Leiria","Free (public holiday). A children's play where the elf Floco has to save Christmas from the Snow Queen, and the audience gets to help.","https://leiriagenda.cm-leiria.pt/pt/agenda/o-pai-natal-e-a-rainha-da-neve",D(12,1),t0=T(16),t1=T(18))
@@ -89,7 +89,7 @@ def fold(line):
             out.append(cur); cur=' '+ch; n=1+b
         else: cur+=ch; n+=b
     out.append(cur); return '\r\n'.join(out)
-now=datetime.utcnow().strftime('%Y%m%dT%H%M%SZ')
+now=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//FeLIS Natal//Christmas digest calendar//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH",
 "X-WR-CALNAME:FeLIS Natal 2026","X-WR-CALDESC:"+esc("Kid-friendly Christmas events around Leiria, from the FeLIS Natal WhatsApp digests. Updated weekly."),
 "X-WR-TIMEZONE:Europe/Lisbon","REFRESH-INTERVAL;VALUE=DURATION:PT12H","X-PUBLISHED-TTL:PT12H",
@@ -102,7 +102,7 @@ for e in sorted(EV,key=lambda e:(e['start'],e['t0'] or (0,0),e['title'])):
     k=e['key'] or slug(e['title'])
     uid=k+"@felis-natal"
     assert uid not in uids, uid; uids.add(uid)
-    L+=["BEGIN:VEVENT","UID:"+uid,"DTSTAMP:"+now,"SEQUENCE:0"]
+    L+=["BEGIN:VEVENT","UID:"+uid,"DTSTAMP:"+now,"LAST-MODIFIED:"+now,"SEQUENCE:"+str(e.get("seq",0))]
     if e['t0'] is None:
         end=(e['end'] or e['start'])+timedelta(days=1)   # DTEND exclusive
         L+=["DTSTART;VALUE=DATE:"+e['start'].strftime('%Y%m%d'),"DTEND;VALUE=DATE:"+end.strftime('%Y%m%d')]
