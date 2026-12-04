@@ -80,6 +80,8 @@ ev("Natal à Luz do Mosteiro (Batalha)","Largo do Condestável, Batalha","Free a
 for a,b,pl in [((12,5),(12,6),"Praça do Município"),((12,12),(12,13),"Praça Mouzinho de Albuquerque"),((12,19),(12,20),"Largo do Condestável")]:
     ev("Auto de Natal (Batalha)","%s, Batalha"%pl,"New this year: a Christmas play (Auto de Natal) told in three parts, part of Natal à Luz do Mosteiro. Shared by Deborah.","https://www.instagram.com/p/Df25PwLB8dd/",D(*a),D(*b),key="auto-natal-batalha-%02d%02d"%a)
 ev("Christmas Concert: Leiria choirs (Aldeia Natal)","Aldeia Natal Leiria, Leiria","Multi-choir Christmas concert bringing together several Leiria choirs, including the Coro Infanto-Juvenil da Academia Coral Mezzo. Shared by a group member.","https://externalvytum.github.io/felis-natal-calendar/",D(11,29),t0=T(15),t1=T(16,30),key="concerto-natal-aldeia-natal-leiria-1129")
+ev("Christmas food drive: LIS student council & Grade 7 (Marinha Grande)","Continente Modelo (near McDonald's), Marinha Grande","Christmas food drive by the LIS student council and Grade 7 students. Shared by René.","https://www.facebook.com/share/r/1QaVR8YhM5/",D(11,28),t0=T(15),t1=T(17),key="lis-food-drive-mgrande-1128")
+ev("Christmas food drive: LIS student council & Grade 7 (Leiria)","Lidl Leiria, Paulo VI, Leiria","Christmas food drive by the LIS student council and Grade 7 students. Shared by René.","https://www.facebook.com/share/r/1QaVR8YhM5/",D(11,29),t0=T(11),t1=T(13),key="lis-food-drive-leiria-1129")
 
 # ---------------- render ----------------
 def esc(s): return s.replace('\\','\\\\').replace(';','\\;').replace(',','\\,').replace('\n','\\n')
