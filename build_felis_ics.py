@@ -133,6 +133,33 @@ for d in [(12,12),(12,13)]:
         ev("Contos de Natal no Mercado de Natal (Alcobaça)","Praça 25 de Abril, Alcobaça (É Natal em Alcobaça)","Christmas stories at the market. Kids' rides are on too (ages 2–12): €2 per ride or €5 for three.",ALC_PORTAL,D(*d),t0=t0,key="contos-natal-alcobaca-%02d%02d-%s"%(d[0],d[1],hhmm))
 ev("André Melão – Espetáculo de Magia","Auditório Municipal, Pombal","€2. A family magic show with lots of audience participation.","https://pombal-acontece.cm-pombal.pt/eventos/andre-melao-espetaculo-de-magia-224",D(12,20),t0=T(16),key="andre-melao-magia-pombal-1220")
 ev("Passagem de Ano em Pombal","Jardim do Cardal, Pombal","Free. Fireworks from the Castelo de Pombal at midnight, then Marisa Liz in concert at 12:15am. From 10:30pm; no end time given.","https://pombal-acontece.cm-pombal.pt/eventos/passagem-de-ano-em-pombal-im1W",D(12,31),t0=T(22,30),key="passagem-de-ano-pombal-1231")
+# ---- Digest 8 ----
+OUREM="https://www.ourem.pt/evento/ourem-natal/"
+TENDA_OUREM="Tenda de Natal, Jardim Le Plessis-Trévise, Ourém"
+ev('Oficina de Artes "A minha Árvore Encantada"',TENDA_OUREM,"Free, booking required. Christmas arts workshop, part of the Ourém Natal weekend at the Tenda de Natal.",OUREM,D(12,12),t0=T(11),key="arvore-encantada-ourem-1212")
+ev('Oficina "Fábrica dos Enfeites de Natal"',TENDA_OUREM,"Christmas decorations workshop, part of the Ourém Natal weekend at the Tenda de Natal.",OUREM,D(12,12),t0=T(14,30),key="fabrica-enfeites-natal-ourem-1212")
+ev("Caça ao Tesouro Natalício",TENDA_OUREM,"Christmas treasure hunt, part of the Ourém Natal weekend at the Tenda de Natal.",OUREM,D(12,12),t0=T(17),key="caca-tesouro-natalicio-ourem-1212")
+ev("Música de Natal para Encantar",TENDA_OUREM,"Christmas music for kids, part of the Ourém Natal weekend at the Tenda de Natal.",OUREM,D(12,13),t0=T(10),key="musica-natal-encantar-ourem-1213")
+ev('"O Maestro Pautas" + face painting',TENDA_OUREM,"Kids' show, with face painting, part of the Ourém Natal weekend at the Tenda de Natal.",OUREM,D(12,13),t0=T(18),key="maestro-pautas-ourem-1213")
+ev('"Aventura do Pai Natal e o Mundo Sem Cor" (Fátima)',"Salão Paroquial, Fátima","Kids' show, part of the Ourém Natal programme.",OUREM,D(12,13),t0=T(17,30),key="aventura-pai-natal-mundo-sem-cor-fatima-1213")
+LS="https://www.leiriashopping.pt/artigo/o-natal-na-floresta-encantada-chega-ao-leiria-shopping"
+LS_LOC="LeiriaShopping (Alto do Vieiro), Leiria"
+LS_WKND="Free workshops 11am–2pm & 3–6pm: kids make a Christmas craft with the family. Espaço Pai e Mãe Natal 11am–2pm & 3–7pm: meet Pai Natal and Mãe Natal and get a wooden magnet. Free mini waffles too."
+for a,b in [((12,12),(12,13)),((12,19),(12,20))]:
+    ev("Natal na Floresta Encantada: workshops + Espaço Pai e Mãe Natal",LS_LOC,LS_WKND,LS,D(*a),D(*b),key="floresta-encantada-leiriashopping-%02d%02d"%a)
+ev("Natal na Floresta Encantada: Espaço Pai e Mãe Natal (weekdays)",LS_LOC,"Espaço Pai e Mãe Natal: meet Pai Natal and Mãe Natal and get a wooden magnet. 21–23 Dec 11am–2pm & 3–6pm; 24 Dec 11am–3pm. Free mini waffles too.",LS,D(12,21),D(12,24),key="floresta-encantada-leiriashopping-1221")
+ev("Workshop de Bolo Rei e filhoses","Tenda de Natal, Ourém","A workshop on making Bolo Rei and filhoses, the two classic Portuguese Christmas treats.",OUREM,D(12,18),t0=T(14,30),key="workshop-bolo-rei-filhoses-ourem-1218")
+ev('"Neste Natal, a Freguesia Junta-se!"',"Jardim Luís de Camões, Marinha Grande","An inflatable cinema showing Christmas shorts and films, Mãe Natal and Pai Natal strolling around, balloon modelling, elf face painting, candyfloss and popcorn. Times not published.",MG,D(12,19),D(12,20),key="neste-natal-freguesia-junta-se-marinha-grande")
+TENDA_MG="Tenda de Espetáculos, Parque da Cerca, Marinha Grande"
+ev('"Cantar às Estrelas"',TENDA_MG,"Christmas songs and Janeiras for the whole family.",MG,D(12,19),t0=T(16,30),key="cantar-as-estrelas-marinha-1219")
+ev('"Um Conto de Natal" (Marinha Grande)',TENDA_MG,"A Dickens-style Christmas story with three spirits, for the whole family.",MG,D(12,20),t0=T(15,30),key="um-conto-de-natal-marinha-1220")
+ev('"Um Sonho de Natal"',TENDA_MG,"A musical about a girl who learns what Christmas is really about.",MG,D(12,20),t0=T(17,30),key="um-sonho-de-natal-marinha-1220")
+ev("Espetáculo de Natal com o Professor Idalécio","Teatro Municipal de Ourém, Ourém","€2.50. About an hour of well-known children's Christmas songs, with live instruments and Christmas characters. The kids sing, dance and join in.","https://teatromunicipal.ourem.pt/evento/professor-idalecio/",D(12,20),t0=T(15),key="professor-idalecio-ourem-1220")
+VP="https://leiriagenda.cm-leiria.pt/pt/agenda/o-que-guardamos-no-inverno"
+for t0,t1,hhmm in [(T(10,30),T(12),"1030"),(T(15),T(16,30),"1500")]:
+    ev('"O que guardamos no inverno?" (Villa Portela)',"Centro de Artes Villa Portela, Leiria","Free, booking required (966 590 701 / villaportela@cm-leiria.pt). Family art workshop for families with children over 3: make a small winter installation together.",VP,D(12,19),t0=t0,t1=t1,key="o-que-guardamos-no-inverno-1219-%s"%hhmm)
+ev('"Faz uma rena de Natal com paus" (Villa Portela)',"Centro de Artes Villa Portela, Leiria","Free, booking required (966 590 701 / villaportela@cm-leiria.pt). Family art workshop for families with children over 8: make a wooden reindeer sculpture together.",VP,D(12,20),t0=T(10),t1=T(12,30),key="faz-uma-rena-de-natal-com-paus-1220")
+ev("Mercadinho de Natal de Albergaria dos Doze","next to the Junta de Freguesia, Albergaria dos Doze (Pombal)","Free. A village Christmas market run by local associations, with Christmas treats and music. Pai Natal arrives on Sunday afternoon. From 4pm Sat until 7pm Sun.","https://pombal-acontece.cm-pombal.pt/eventos/mercadinho-de-natal-241",D(12,19),D(12,20),key="mercadinho-albergaria-dos-doze")
 # ---- Shared by members ----
 ev("Castelo Mágico (Montemor-o-Velho)","Castelo de Montemor-o-Velho","Christmas village in the castle with attractions and family shows. Shared by Wanja.","https://www.castelomagico.eu/",D(11,28),D(12,23))
 ev("Natal à Luz do Mosteiro (Batalha)","Largo do Condestável, Batalha","Free activities for all ages: Casa do Pai Natal, kids' train, slide, Floresta de Luz Christmas tree exhibition, Mega Tenda Kids (inflatables, retro gaming, Lego exhibition, workshops, face painting), obstacle circuit, traditional games, Palco Encantado and a Christmas market. Lights switch on 27 Nov. Shared by Deborah.","https://www.instagram.com/p/Df25PwLB8dd/",D(11,27),date(2027,1,6),key="natal-luz-mosteiro-batalha")
