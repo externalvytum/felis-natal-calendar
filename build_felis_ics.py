@@ -103,8 +103,6 @@ ev("Grande Desfile de Natal (Alcobaça)","from the Paços do Concelho to the Mos
 ev("Árvore de Natal lights (Alcobaça)","Alcobaça","The Christmas tree lights go on after the Grande Desfile.",ALC,D(12,5),t0=T(17,30),key="arvore-natal-lights-alcobaca-1205")
 # ---- Digest 6 ----
 PDM_WKND="https://www.municipio-portodemos.pt/pages/1957?event_id=4573"
-for d in [(12,10),(12,11)]:  # 17 & 18 Dec removed 16 Dec 2026: no 2026 source confirms Sabores do Castelo
-    ev("Sabores do Castelo","Salão Nobre do Castelo, Leiria","A Portuguese Christmas tasting: filhoses de abóbora, Bolo Rei, ginger biscuits and apple-cinnamon tea, in the castle itself.","https://www.cm-leiria.pt/noticia/sabores-do-castelo-na-quadra-de-natal",D(*d),t0=T(14),t1=T(17),key="sabores-do-castelo-%02d%02d"%d)
 ev("Natal Encantado: clowns","Tenda Natal / Praça Arménio Marques, Porto de Mós","Free clown show, part of the Natal Encantado weekend.",PDM_WKND,D(12,12),t0=T(11),key="natal-encantado-clowns-1212")
 ev("Natal Encantado: Nós de Natal (Scouts' workshop)","Tenda Natal / Praça Arménio Marques, Porto de Mós","Free Scouts' Christmas workshop, part of the Natal Encantado weekend.",PDM_WKND,D(12,12),t0=T(14,30),key="natal-encantado-nos-de-natal-1212")
 ev("Zespantalho Encontra a Aldeia Vestida de Natal","Tenda Natal / Praça Arménio Marques, Porto de Mós","Free kids' play, part of the Natal Encantado weekend.",PDM_WKND,D(12,12),t0=T(16),key="natal-encantado-zespantalho-1212")
